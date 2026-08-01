@@ -1,0 +1,60 @@
+person
+
+#	Name	Type	Collation	Attributes	Null	Default	Comments	Extra	Action
+	1	id Primary	int(11)			No	None		AUTO_INCREMENT	Change Change	Drop Drop	
+	2	name	varchar(100)	utf8mb4_general_ci		No	None			Change Change	Drop Drop	
+	3	address	varchar(200)	utf8mb4_general_ci		No	None			Change Change	Drop Drop	
+	4	region	varchar(100)	utf8mb4_general_ci		No	None			Change Change	Drop Drop	
+	5	dob	date			No	None			Change Change	Drop Drop	
+	6	mobile	varchar(20)	utf8mb4_general_ci		No	None			Change Change	Drop Drop	
+	7	email	varchar(20)	utf8mb4_general_ci		No	None			Change Change	Drop Drop	
+	8	password	varchar(100)	utf8mb4_general_ci		No	None			Change Change	Drop Drop	
+
+
+
+
+voter
+
+	#	Name	Type	Collation	Attributes	Null	Default	Comments	Extra	Action
+	1	id Index	int(11)			No	None			Change Change	Drop Drop	
+	2	status	varchar(10)	utf8mb4_general_ci		No	None			Change Change	Drop Drop	
+	3	rank_choice_list	int(11)			No	None			Change Change	Drop Drop	
+
+
+candidate
+
+	#	Name	Type	Collation	Attributes	Null	Default	Comments	Extra	Action
+	1	id Index	int(11)			No	None			Change Change	Drop Drop	
+	2	party	varchar(100)	utf8mb4_general_ci		No	None			Change Change	Drop Drop	
+	3	political_history	text	utf8mb4_general_ci		No	None			Change Change	Drop Drop	
+	4	status	varchar(10)	utf8mb4_general_ci		No	None			Change Change	Drop Drop	
+	5	manifesto	text	utf8mb4_general_ci		No	None			Change Change	Drop Drop	
+
+
+election
+
+#	Name	Type	Collation	Attributes	Null	Default	Comments	Extra	Action
+	1	event_id Primary	int(11)			No	None		AUTO_INCREMENT	Change Change	Drop Drop	
+	2	election_type	varchar(100)	utf8mb4_general_ci		No	None			Change Change	Drop Drop	
+	3	region	varchar(100)	utf8mb4_general_ci		No	None			Change Change	Drop Drop	
+	4	status	varchar(10)	utf8mb4_general_ci		No	None			Change Change	Drop Drop	
+	5	start_date	datetime			No	None			Change Change	Drop Drop	
+	6	end_date	datetime			No	None			Change Change	Drop Drop	
+
+
+participation
+
+	#	Name	Type	Collation	Attributes	Null	Default	Comments	Extra	Action
+	1	event_id Index	int(11)			No	None			Change Change	Drop Drop	
+	2	user_id	int(11)			No	None			Change Change	Drop Drop	
+	3	candidate_id	int(11)			No	None			Change Change	Drop Drop	
+	4	rank	int(11)			No	None			Change Change	Drop Drop	
+	5	party	varchar(100)	utf8mb4_general_ci		No	None			Change Change	Drop Drop	
+
+
+result
+
+#	Name	Type	Collation	Attributes	Null	Default	Comments	Extra	Action
+	1	event_id Index	int(11)			No	None			Change Change	Drop Drop	
+	2	party	int(11)			No	None			Change Change	Drop Drop	
+	3	score	int(11)			No	None			Change Change	Drop Drop	

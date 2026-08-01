@@ -1,0 +1,7 @@
+# Do not commit local DB credentials
+/db.php
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+.vscode/
